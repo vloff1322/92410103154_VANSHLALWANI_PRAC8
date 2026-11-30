@@ -1,10 +1,10 @@
 Choose ONE connection string and place it in appsettings.json under ConnectionStrings:DefaultConnection.
 
 1) Visual Studio LocalDB (default)
-Server=(localdb)\\MSSQLLocalDB;Database=InventoryDB;Trusted_Connection=True;TrustServerCertificate=True;
+Server=(localdb)\MSSQLLocalDB;Database=InventoryDB;Trusted_Connection=True;TrustServerCertificate=True;
 
 2) SQL Server Express
-Server=.\\SQLEXPRESS;Database=InventoryDB;Trusted_Connection=True;TrustServerCertificate=True;
+Server=.\SQLEXPRESS;Database=InventoryDB;Trusted_Connection=True;TrustServerCertificate=True;
 
 3) Full SQL Server (Windows login)
 Server=YOUR_PC_NAME;Database=InventoryDB;Trusted_Connection=True;TrustServerCertificate=True;
@@ -12,4 +12,4 @@ Server=YOUR_PC_NAME;Database=InventoryDB;Trusted_Connection=True;TrustServerCert
 4) SQL Server login (username and password)
 Server=YOUR_PC_NAME;Database=InventoryDB;User Id=sa;Password=YourPassword;TrustServerCertificate=True;
 
-Note: inside appsettings.json every backslash must be written twice, for example (localdb)\\MSSQLLocalDB.
+Note: inside appsettings.json every backslash must be written twice, for example (localdb)\MSSQLLocalDB.
