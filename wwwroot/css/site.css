@@ -1,0 +1,26 @@
+html { font-size: 14px; }
+body { min-height: 100vh; background: #f1f4fa; color: #172033; }
+.topbar { background: linear-gradient(105deg, #101b2d, #075d55); padding: 14px 0; }
+.brand { color: #fff; font-size: 1.15rem; font-weight: 800; letter-spacing: .02em; text-decoration: none; }
+.brand span { color: #4dd3b1; }
+.page-head { display: flex; justify-content: space-between; align-items: center; gap: 20px; color: #fff; padding: 26px; border-radius: 16px; background: linear-gradient(120deg, #102236, #087d70); box-shadow: 0 8px 24px rgba(16,34,54,.15); }
+.page-head h1 { font-size: 2rem; font-weight: 800; }
+.eyebrow { font-size: .68rem; letter-spacing: .18em; font-weight: 800; opacity: .72; margin-bottom: 6px; }
+.stats { display: flex; gap: 10px; }
+.stat { display: grid; text-align: center; align-content: center; min-width: 78px; padding: 12px; border-radius: 12px; background: rgba(255,255,255,.14); }
+.stat strong { font-size: 1.45rem; }
+.stat span { font-size: .72rem; opacity: .82; }
+.card { border-radius: 14px; }
+.table thead th { color: #667085; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+.stock { display: inline-block; min-width: 28px; text-align: center; padding: 3px 9px; border-radius: 20px; font-weight: 700; font-size: .78rem; }
+.stock.good { color: #13764a; background: #d9f5e7; }
+.stock.warning { color: #8b5b00; background: #fff0c2; }
+.stock.danger { color: #a52323; background: #ffe0e0; }
+.form-wrap { max-width: 760px; margin: 12px auto; }
+.form-heading { margin-bottom: 16px; }
+.form-heading h1 { font-size: 1.9rem; font-weight: 800; }
+.delete-icon { width: 42px; height: 42px; margin: 0 auto 12px; display: grid; place-items: center; border-radius: 50%; background: #ffe0e0; color: #bf3030; font-weight: 900; font-size: 1.4rem; }
+.summary { width: min(100%, 280px); display: grid; grid-template-columns: 1fr 1fr; gap: 8px; text-align: left; padding: 14px; border-radius: 10px; background: #f5f7fb; }
+.summary span { color: #667085; }
+.foot { text-align: center; padding: 26px 0; color: #748094; font-size: .8rem; }
+@media (max-width: 700px) { .page-head { display: block; } .stats { margin-top: 18px; } }
